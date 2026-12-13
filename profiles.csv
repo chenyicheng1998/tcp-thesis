@@ -1,0 +1,5 @@
+name,rate_mbit,rtt_ms,loss_pct
+5g_good,200,20,0
+4g_typical,50,40,0
+cell_congested,10,60,0
+weak_mobile,10,80,0.5

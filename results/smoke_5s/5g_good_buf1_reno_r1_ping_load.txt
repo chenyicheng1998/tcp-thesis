@@ -1,0 +1,27 @@
+PING 10.0.2.2 (10.0.2.2) 56(84) bytes of data.
+[1797168122.200066] 64 bytes from 10.0.2.2: icmp_seq=1 ttl=63 time=20.2 ms
+[1797168122.400495] 64 bytes from 10.0.2.2: icmp_seq=2 ttl=63 time=20.1 ms
+[1797168122.620719] 64 bytes from 10.0.2.2: icmp_seq=3 ttl=63 time=39.9 ms
+[1797168122.802014] 64 bytes from 10.0.2.2: icmp_seq=4 ttl=63 time=20.0 ms
+[1797168123.003209] 64 bytes from 10.0.2.2: icmp_seq=5 ttl=63 time=20.9 ms
+[1797168123.204889] 64 bytes from 10.0.2.2: icmp_seq=6 ttl=63 time=21.4 ms
+[1797168123.405855] 64 bytes from 10.0.2.2: icmp_seq=7 ttl=63 time=21.8 ms
+[1797168123.607629] 64 bytes from 10.0.2.2: icmp_seq=8 ttl=63 time=22.5 ms
+[1797168123.808464] 64 bytes from 10.0.2.2: icmp_seq=9 ttl=63 time=22.6 ms
+[1797168124.008826] 64 bytes from 10.0.2.2: icmp_seq=10 ttl=63 time=23.3 ms
+[1797168124.210415] 64 bytes from 10.0.2.2: icmp_seq=11 ttl=63 time=24.3 ms
+[1797168124.410956] 64 bytes from 10.0.2.2: icmp_seq=12 ttl=63 time=24.3 ms
+[1797168124.611514] 64 bytes from 10.0.2.2: icmp_seq=13 ttl=63 time=24.4 ms
+[1797168124.813208] 64 bytes from 10.0.2.2: icmp_seq=14 ttl=63 time=25.5 ms
+[1797168125.013116] 64 bytes from 10.0.2.2: icmp_seq=15 ttl=63 time=25.7 ms
+[1797168125.214847] 64 bytes from 10.0.2.2: icmp_seq=16 ttl=63 time=26.5 ms
+[1797168125.415949] 64 bytes from 10.0.2.2: icmp_seq=17 ttl=63 time=26.9 ms
+[1797168125.617542] 64 bytes from 10.0.2.2: icmp_seq=18 ttl=63 time=27.3 ms
+[1797168125.818667] 64 bytes from 10.0.2.2: icmp_seq=19 ttl=63 time=27.9 ms
+[1797168126.019308] 64 bytes from 10.0.2.2: icmp_seq=20 ttl=63 time=28.4 ms
+[1797168126.219883] 64 bytes from 10.0.2.2: icmp_seq=21 ttl=63 time=28.3 ms
+[1797168126.421397] 64 bytes from 10.0.2.2: icmp_seq=22 ttl=63 time=29.3 ms
+[1797168126.621973] 64 bytes from 10.0.2.2: icmp_seq=23 ttl=63 time=29.3 ms
+[1797168126.822609] 64 bytes from 10.0.2.2: icmp_seq=24 ttl=63 time=29.4 ms
+[1797168127.022629] 64 bytes from 10.0.2.2: icmp_seq=25 ttl=63 time=29.7 ms
+[1797168127.224299] 64 bytes from 10.0.2.2: icmp_seq=26 ttl=63 time=30.4 ms

@@ -1,0 +1,30 @@
+PING 10.0.2.2 (10.0.2.2) 56(84) bytes of data.
+[1797167760.972029] 64 bytes from 10.0.2.2: icmp_seq=1 ttl=63 time=80.3 ms
+[1797167761.172560] 64 bytes from 10.0.2.2: icmp_seq=2 ttl=63 time=80.2 ms
+[1797167761.373079] 64 bytes from 10.0.2.2: icmp_seq=3 ttl=63 time=80.2 ms
+[1797167761.573607] 64 bytes from 10.0.2.2: icmp_seq=4 ttl=63 time=80.2 ms
+[1797167761.774087] 64 bytes from 10.0.2.2: icmp_seq=5 ttl=63 time=80.2 ms
+[1797167761.974503] 64 bytes from 10.0.2.2: icmp_seq=6 ttl=63 time=80.1 ms
+[1797167762.175035] 64 bytes from 10.0.2.2: icmp_seq=7 ttl=63 time=80.2 ms
+[1797167762.375271] 64 bytes from 10.0.2.2: icmp_seq=8 ttl=63 time=80.1 ms
+[1797167762.575823] 64 bytes from 10.0.2.2: icmp_seq=9 ttl=63 time=80.2 ms
+[1797167762.776219] 64 bytes from 10.0.2.2: icmp_seq=10 ttl=63 time=80.1 ms
+[1797167762.976688] 64 bytes from 10.0.2.2: icmp_seq=11 ttl=63 time=80.2 ms
+[1797167763.177183] 64 bytes from 10.0.2.2: icmp_seq=12 ttl=63 time=80.2 ms
+[1797167763.377630] 64 bytes from 10.0.2.2: icmp_seq=13 ttl=63 time=80.2 ms
+[1797167763.578180] 64 bytes from 10.0.2.2: icmp_seq=14 ttl=63 time=80.3 ms
+[1797167763.778610] 64 bytes from 10.0.2.2: icmp_seq=15 ttl=63 time=80.2 ms
+[1797167763.979134] 64 bytes from 10.0.2.2: icmp_seq=16 ttl=63 time=80.2 ms
+[1797167764.179520] 64 bytes from 10.0.2.2: icmp_seq=17 ttl=63 time=80.1 ms
+[1797167764.380133] 64 bytes from 10.0.2.2: icmp_seq=18 ttl=63 time=80.2 ms
+[1797167764.580589] 64 bytes from 10.0.2.2: icmp_seq=19 ttl=63 time=80.1 ms
+[1797167764.781167] 64 bytes from 10.0.2.2: icmp_seq=20 ttl=63 time=80.3 ms
+[1797167764.981671] 64 bytes from 10.0.2.2: icmp_seq=21 ttl=63 time=80.2 ms
+[1797167765.182200] 64 bytes from 10.0.2.2: icmp_seq=22 ttl=63 time=80.2 ms
+[1797167765.382768] 64 bytes from 10.0.2.2: icmp_seq=23 ttl=63 time=80.2 ms
+[1797167765.583246] 64 bytes from 10.0.2.2: icmp_seq=24 ttl=63 time=80.1 ms
+[1797167765.783806] 64 bytes from 10.0.2.2: icmp_seq=25 ttl=63 time=80.3 ms
+
+--- 10.0.2.2 ping statistics ---
+25 packets transmitted, 25 received, 0% packet loss, time 4812ms
+rtt min/avg/max/mdev = 80.056/80.194/80.262/0.056 ms

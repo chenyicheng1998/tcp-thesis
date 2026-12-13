@@ -1,0 +1,29 @@
+PING 10.0.2.2 (10.0.2.2) 56(84) bytes of data.
+[1797177509.862479] 64 bytes from 10.0.2.2: icmp_seq=1 ttl=63 time=80.3 ms
+[1797177510.063042] 64 bytes from 10.0.2.2: icmp_seq=2 ttl=63 time=80.2 ms
+[1797177510.263541] 64 bytes from 10.0.2.2: icmp_seq=3 ttl=63 time=80.2 ms
+[1797177510.464110] 64 bytes from 10.0.2.2: icmp_seq=4 ttl=63 time=80.3 ms
+[1797177510.664693] 64 bytes from 10.0.2.2: icmp_seq=5 ttl=63 time=80.2 ms
+[1797177510.865170] 64 bytes from 10.0.2.2: icmp_seq=6 ttl=63 time=80.3 ms
+[1797177511.065772] 64 bytes from 10.0.2.2: icmp_seq=7 ttl=63 time=80.3 ms
+[1797177511.266366] 64 bytes from 10.0.2.2: icmp_seq=8 ttl=63 time=80.3 ms
+[1797177511.466914] 64 bytes from 10.0.2.2: icmp_seq=9 ttl=63 time=80.2 ms
+[1797177511.667369] 64 bytes from 10.0.2.2: icmp_seq=10 ttl=63 time=80.1 ms
+[1797177511.867955] 64 bytes from 10.0.2.2: icmp_seq=11 ttl=63 time=80.3 ms
+[1797177512.068474] 64 bytes from 10.0.2.2: icmp_seq=12 ttl=63 time=80.2 ms
+[1797177512.269058] 64 bytes from 10.0.2.2: icmp_seq=13 ttl=63 time=80.2 ms
+[1797177512.469667] 64 bytes from 10.0.2.2: icmp_seq=14 ttl=63 time=80.3 ms
+[1797177512.670267] 64 bytes from 10.0.2.2: icmp_seq=15 ttl=63 time=80.3 ms
+[1797177513.071505] 64 bytes from 10.0.2.2: icmp_seq=17 ttl=63 time=80.3 ms
+[1797177513.272077] 64 bytes from 10.0.2.2: icmp_seq=18 ttl=63 time=80.2 ms
+[1797177513.472361] 64 bytes from 10.0.2.2: icmp_seq=19 ttl=63 time=80.1 ms
+[1797177513.672948] 64 bytes from 10.0.2.2: icmp_seq=20 ttl=63 time=80.3 ms
+[1797177513.873454] 64 bytes from 10.0.2.2: icmp_seq=21 ttl=63 time=80.2 ms
+[1797177514.073938] 64 bytes from 10.0.2.2: icmp_seq=22 ttl=63 time=80.2 ms
+[1797177514.274549] 64 bytes from 10.0.2.2: icmp_seq=23 ttl=63 time=80.3 ms
+[1797177514.475154] 64 bytes from 10.0.2.2: icmp_seq=24 ttl=63 time=80.2 ms
+[1797177514.675562] 64 bytes from 10.0.2.2: icmp_seq=25 ttl=63 time=80.2 ms
+
+--- 10.0.2.2 ping statistics ---
+25 packets transmitted, 24 received, 4% packet loss, time 4813ms
+rtt min/avg/max/mdev = 80.087/80.231/80.290/0.053 ms
